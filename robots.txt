@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /admin/
-Disallow: /uploads/
-
-Sitemap: https://mevlutkaya.com.tr/sitemap.xml
