@@ -1,11 +1,18 @@
-# ⚡ IT Destek, Otomasyon & Yönetim Portalı
+# ⚡ mevlutkaya.com.tr
 
-Kişisel portföy, dinamik CMS, blog altyapısı, ziyaretçi sayacı ve BT operasyonları için geliştirilmiş modern açık kaynaklı yönetim sistemi.
+Bilgi Sistemleri Uzmanı Mevlüt Kaya'nın kişisel sitesi: online araçlar, bilgi bankası ve blog.
 
-🔗 **Canlı Sistem:** [mevlutkaya.com.tr](https://mevlutkaya.com.tr)
+🔗 **Canlı site:** https://mevlutkaya.com.tr
 
-### 🚀 Özellikler
-- **Neo-Glassmorphism Tasarım:** Çoklu tema desteği (Cyan, Green, Amber) ve özel imleç/spotlight efektleri.
-- **Döküman & Kurulum Portalı:** Sürücüler, kurulum setupları, YouTube video rehber entegrasyonu ve indirme takibi.
-- **PDF Araçları:** Tarayıcı tabanlı hızlı araçlar ve dinamik sayfa yönetimi.
-- **Güvenli Mimari:** PDO tabanlı SQL injection koruması ve KVKK uyumlu `ip_hash` sayaç sistemi.
+## Özellikler
+- PDF araçları dahil 90'dan fazla online araç
+- Bilgi bankası ve blog
+- Yapay zekâ destekli MK Asistan
+- Türkçe, İngilizce, Almanca, Rusça ve Boşnakça dil desteği (çeviriler kademeli yayına giriyor)
+- Tarayıcı diline ve bölgeye göre otomatik dil seçimi
+
+## Teknolojiler
+PHP 8 · MariaDB · Tailwind CSS · JavaScript · Gemini API · IndexNow
+
+## Not
+Bu depo tanıtım amaçlıdır. Sitenin güncel kaynak kodu herkese açık değildir.
